@@ -60,7 +60,7 @@ L'ambiente d'uso primario è lo spazio museale fisico, un contesto che richiede 
 - **guida tascabile**, puoi seguire l'itinerario dal telefono, con informazioni sul quadro attuale.
 - **diario personale**, dove si possono vedere le cose che hai salvato.
 - **utilità**: setting, gestione account.
-- **dialogo con AI**
+- **dialogo con AI**: (l'esempio dell'utilizzo dell'ai è definito dalla skill caricata nella consegna)
 - **collegamento alle fonti**
 - **visualizzazione commenti**, per confrontare la propria opinione con quelle altrui.
 
